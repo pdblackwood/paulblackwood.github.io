@@ -52,14 +52,7 @@
     .tag { border: 1px solid var(--line); padding: 5px 9px; border-radius: 2px; font-size: 11px; color: #59655f; background: #fbfcf8; }
     .portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .project { background: var(--white); border: 1px solid var(--line); overflow: hidden; }
-    .art-placeholder {
-      min-height: 290px; display: flex; flex-direction: column; justify-content: center; align-items: center;
-      text-align: center; padding: 30px; color: #68736d;
-      background: repeating-linear-gradient(135deg, #e9ece4, #e9ece4 12px, #e2e6dc 12px, #e2e6dc 24px);
-    }
-    .art-placeholder .plus { font-size: 40px; font-weight: 200; line-height: 1; margin-bottom: 12px; color: #879286; }
-    .art-placeholder strong { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; }
-    .art-placeholder span { font-size: 11px; margin-top: 7px; max-width: 260px; }
+    .project-image { display: block; width: 100%; height: 290px; object-fit: contain; background: #e9ece4; }
     .project-info { padding: 20px 22px 23px; }
     .project-info h3 { margin: 0 0 5px; font-size: 17px; }
     .project-info p { margin: 0; color: var(--muted); font-size: 13px; }
@@ -88,7 +81,7 @@
       .section { padding: 55px 0; }
       .section-head, .experience { grid-template-columns: 1fr; gap: 14px; }
       .skills-grid, .portfolio-grid, .two-col { grid-template-columns: 1fr; }
-      .art-placeholder { min-height: 230px; }
+      .project-image { height: 230px; }
       .footer-bottom { flex-direction: column; }
     }
   </style>
@@ -132,38 +125,32 @@
           <div class="section-kicker">01 / Selected work</div>
           <div>
             <h2>A few things<br>I've made.</h2>
-            <p class="intro" style="margin-top:18px">A place for publication spreads, infographics, brand work, print pieces and web projects. Replace each placeholder with a project image and update its caption.</p>
+            <p class="intro" style="margin-top:18px">A selection of publication design, data visualization, brand work, print pieces and web projects.</p>
           </div>
         </div>
         <div class="portfolio-grid">
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/data-visualization.jpg" alt="Editorial publication layout"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Editorial layout / newsletter / market report</span></div>
+            <img class="project-image" src="images/Untitled-1.png" alt="Fastmarkets PPI Pulp &amp; Paper Week publication cover">
             <div class="project-info"><h3>Editorial &amp; Publication Design</h3><p>Newsletters, market reports, whitepapers and research publications.</p></div>
           </article>
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/data-visualization.jpg" alt="Data visualization and infographic"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Infographic / chart / data visualization</span></div>
+            <img class="project-image" src="images/Untitled-11.png" alt="Woodfiber &amp; Biomass Markets publication with charts and data visualization">
             <div class="project-info"><h3>Data Visualization</h3><p>Charts, graphs and infographics that make complex information easier to understand.</p></div>
           </article>
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/brand-print.jpg" alt="Brand identity and print collateral"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Brand identity / campaign / print collateral</span></div>
+            <img class="project-image" src="images/Picture 3.jpg" alt="Glookies gluten-free cookies promotional brochure">
             <div class="project-info"><h3>Branding &amp; Marketing</h3><p>Identity, direct mail, signage, presentations and promotional materials.</p></div>
           </article>
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/web-design.jpg" alt="Responsive website design"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Website screenshot / responsive web design</span></div>
+            <img class="project-image" src="images/nowwovens.png" alt="Fastmarkets Nonwovens website design">
             <div class="project-info"><h3>Web &amp; Digital</h3><p>Responsive websites, e-commerce, online advertising and digital campaigns.</p></div>
           </article>
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/print-production.jpg" alt="Print production and prepress sample"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Prepress / print production / before-and-after</span></div>
+            <img class="project-image" src="images/Untitled-15.png" alt="Home Depot retail advertising page prepared for print">
             <div class="project-info"><h3>Prepress &amp; Production</h3><p>Preflight, proofing, color correction and press-ready file preparation.</p></div>
           </article>
           <article class="project">
-            <!-- Replace this placeholder with: <img src="images/presentation-design.jpg" alt="Presentation design sample"> -->
-            <div class="art-placeholder"><div class="plus">＋</div><strong>Artwork placeholder</strong><span>Presentation / slide design / document system</span></div>
+            <img class="project-image" src="images/Untitled-2.png" alt="Everett Cooperative Bank tri-fold marketing brochure">
             <div class="project-info"><h3>Presentations &amp; Documents</h3><p>Polished presentations, manuals, templates and complex business documents.</p></div>
           </article>
         </div>
