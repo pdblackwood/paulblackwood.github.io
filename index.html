@@ -28,11 +28,11 @@
     .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
     .topbar { padding: 22px 0; border-bottom: 1px solid var(--line); }
     .nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-    .brand { font-size: 15px; font-weight: 850; letter-spacing: -.04em; }
+    .brand { font-size: 15px; font-weight: 850; letter-spacing: 0em; }
     .navlinks { display: flex; gap: 24px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
     .hero { padding: 100px 0 88px; display: grid; grid-template-columns: 1.3fr .7fr; gap: 64px; align-items: end; }
-    .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 800; color: #61704e; }
-    h1 { font-size: clamp(58px, 9vw, 112px); line-height: .91; letter-spacing: -.085em; margin: 20px 0 26px; max-width: 850px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0em; font-size: 11px; font-weight: 800; color: #61704e; }
+    h1 { font-size: clamp(58px, 9vw, 112px); line-height: .91; letter-spacing: 0em; margin: 20px 0 26px; max-width: 850px; }
     .hero p { font-size: 18px; color: #53605b; max-width: 660px; margin: 0; }
     .hero-side { border-left: 1px solid var(--line); padding: 8px 0 8px 28px; }
     .hero-side strong { display: block; font-size: 13px; margin-bottom: 10px; }
@@ -41,8 +41,8 @@
     .button { display: inline-block; background: var(--accent); padding: 13px 19px; border-radius: 3px; font-size: 13px; font-weight: 800; margin-top: 12px; }
     .section { padding: 76px 0; border-top: 1px solid var(--line); }
     .section-head { display: grid; grid-template-columns: 220px 1fr; gap: 35px; margin-bottom: 38px; }
-    .section-kicker { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; font-weight: 800; color: var(--muted); }
-    h2 { font-size: clamp(32px, 5vw, 54px); line-height: 1; letter-spacing: -.06em; margin: 0; }
+    .section-kicker { font-size: 11px; letter-spacing: 0em; text-transform: uppercase; font-weight: 800; color: var(--muted); }
+    h2 { font-size: clamp(32px, 5vw, 54px); line-height: 1; letter-spacing: 0em; margin: 0; }
     .intro { max-width: 720px; color: #4e5b56; font-size: 17px; margin: 0; }
     .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     .skill-card { background: var(--white); border: 1px solid var(--line); padding: 24px; min-height: 190px; }
@@ -52,14 +52,19 @@
     .tag { border: 1px solid var(--line); padding: 5px 9px; border-radius: 2px; font-size: 11px; color: #59655f; background: #fbfcf8; }
     .portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .project { background: var(--white); border: 1px solid var(--line); overflow: hidden; }
-    .project-image { display: block; width: 100%; height: 290px; object-fit: contain; background: #e9ece4; }
+    .project-image { display: block; width: 100%; height: 290px; object-fit: contain; background: #e9ece4; cursor: zoom-in; }
+    .project-image:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+    .image-viewer { max-width: 96vw; max-height: 96vh; padding: 48px 16px 16px; border: 0; background: #101411; overflow: visible; }
+    .image-viewer::backdrop { background: rgb(0 0 0 / 88%); }
+    .image-viewer img { display: block; max-width: calc(96vw - 32px); max-height: calc(94vh - 64px); object-fit: contain; }
+    .image-viewer button { position: absolute; top: 10px; right: 12px; border: 0; padding: 8px 12px; background: var(--accent); color: var(--ink); font: inherit; cursor: pointer; }
     .project-info { padding: 20px 22px 23px; }
     .project-info h3 { margin: 0 0 5px; font-size: 17px; }
     .project-info p { margin: 0; color: var(--muted); font-size: 13px; }
     .experience { display: grid; grid-template-columns: 220px 1fr; gap: 35px; padding: 30px 0; border-top: 1px solid var(--line); }
     .experience:first-of-type { border-top: 0; padding-top: 0; }
     .date { color: var(--muted); font-size: 12px; padding-top: 5px; }
-    .job-title { font-size: 20px; letter-spacing: -.035em; margin: 0; }
+    .job-title { font-size: 20px; letter-spacing: 0em; margin: 0; }
     .company { font-size: 13px; color: var(--muted); margin: 3px 0 13px; }
     .experience ul { margin: 0; padding-left: 18px; color: #53605b; font-size: 14px; }
     .experience li { margin: 6px 0; padding-left: 4px; }
@@ -112,7 +117,6 @@
         <div class="contact-line">
           <br>
           <a href="mailto:pdblackwood@gmail.com">pdblackwood@gmail.com</a><br>
-          <a href="https://PaulBlackwood.com">PaulBlackwood.com</a><br>
           <a href="https://linkedin.com/in/paulblackwood/">LinkedIn profile</a>
         </div>
         <a class="button" href="mailto:pdblackwood@gmail.com">Let's connect ↗</a>
@@ -339,11 +343,46 @@
         <a class="button" href="mailto:pdblackwood@gmail.com">pdblackwood@gmail.com ↗</a>
         <div class="footer-bottom">
           <span>© <span id="year">2026</span> Paul Blackwood</span>
-          <span>Tyngsborough, MA · <a href="https://linkedin.com/in/paulblackwood/">LinkedIn</a> · <a href="https://PaulBlackwood.com">PaulBlackwood.com</a></span>
+          <span>Tyngsborough, MA · <a href="https://linkedin.com/in/paulblackwood/">LinkedIn</a></span>
         </div>
       </div>
     </section>
   </main>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <dialog class="image-viewer" id="image-viewer" aria-label="Full-size portfolio image">
+    <button type="button" aria-label="Close full-size image">Close</button>
+    <img alt="">
+  </dialog>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const imageViewer = document.getElementById('image-viewer');
+    const viewerImage = imageViewer.querySelector('img');
+    const closeViewer = imageViewer.querySelector('button');
+
+    document.querySelectorAll('.project-image').forEach((image) => {
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', `View full-size image: ${image.alt}`);
+
+      const openViewer = () => {
+        viewerImage.src = image.currentSrc || image.src;
+        viewerImage.alt = image.alt;
+        imageViewer.showModal();
+      };
+
+      image.addEventListener('click', openViewer);
+      image.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openViewer();
+        }
+      });
+    });
+
+    closeViewer.addEventListener('click', () => imageViewer.close());
+    imageViewer.addEventListener('click', (event) => {
+      if (event.target === imageViewer) imageViewer.close();
+    });
+  </script>
 </body>
 </html>
